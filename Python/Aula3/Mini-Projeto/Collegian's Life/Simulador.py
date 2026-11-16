@@ -72,8 +72,7 @@ class Jogador:
 
 
 class Atividade:
-    def __init__(self, nome, custo_energia, custo_turno, custo_dinheiro=0,
-                 ganho_xp=0, ganho_dinheiro=0, ganho_energia=0):
+    def __init__(self, nome, custo_energia, custo_turno, custo_dinheiro=0, ganho_xp=0, ganho_dinheiro=0, ganho_energia=0):
         self.nome = nome
         self.custo_energia = custo_energia
         self.custo_turno = custo_turno
@@ -124,26 +123,22 @@ class Estudar(Atividade):
 
 class Aula(Atividade):
     def __init__(self):
-        super().__init__("Aula", custo_energia=10, custo_turno=1,
-                         custo_dinheiro=60, ganho_xp=30)
+        super().__init__("Aula", custo_energia=10, custo_turno=1, custo_dinheiro=60, ganho_xp=30)
 
 
 class Trabalhar(Atividade):
     def __init__(self):
-        super().__init__("Trabalhar", custo_energia=25, custo_turno=2,
-                         ganho_dinheiro=100)
+        super().__init__("Trabalhar", custo_energia=25, custo_turno=2, ganho_dinheiro=100)
 
 
 class Descansar(Atividade):
     def __init__(self):
-        super().__init__("Descansar", custo_energia=0, custo_turno=1,
-                         ganho_energia=25)
+        super().__init__("Descansar", custo_energia=0, custo_turno=1, ganho_energia=25)
 
 
 class Lazer(Atividade):
     def __init__(self):
-        super().__init__("Lazer", custo_energia=0, custo_turno=1,
-                         custo_dinheiro=40, ganho_energia=35)
+        super().__init__("Lazer", custo_energia=0, custo_turno=1, custo_dinheiro=40, ganho_energia=35)
 
 
 class Simulacao:
@@ -180,8 +175,7 @@ class Simulacao:
         print("Parabéns! Você passou de período, boa sorte no próximo!")
 
     def mostrar_estado(self):
-        print(
-            f"Semana {self.semana_atual}/{self.total_semanas} | "f"Turnos restantes: {self.turnos_restantes}")
+        print(f"Semana {self.semana_atual}/{self.total_semanas} | "f"Turnos restantes: {self.turnos_restantes}")
         print(f"Dinheiro: R$ {self.jogador.get_dinheiro()} | "f"Energia: {self.jogador.get_energia()} | "f"XP: {self.jogador.get_xp()} | "f"Nível: {self.jogador.get_nivel()}")
 
     #  ações do jogador
